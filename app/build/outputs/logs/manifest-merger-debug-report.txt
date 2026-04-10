@@ -1,0 +1,150 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:2:1-16:12
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:2:1-16:12
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:2:1-16:12
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:2:1-16:12
+MERGED from [com.android.support:appcompat-v7:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/ffd39c7ed577cb7090c0387a55ca0c86/transformed/appcompat-v7-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] /Users/jayajha/.gradle/caches/transforms-3/5272333e2979d7cbc3cfa45dea7e8659/transformed/constraint-layout-1.1.3/AndroidManifest.xml:2:1-11:12
+MERGED from [com.android.support:support-fragment:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/425b7869a97165f74719c69a9565ea5b/transformed/support-fragment-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:animated-vector-drawable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/49125151926a6114bd95c6b67cec2471/transformed/animated-vector-drawable-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-core-ui:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/f5de69f81f0dcba579c59e1db7629442/transformed/support-core-ui-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-core-utils:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/b80ad2fb1a707e081475e9108d8df9ea/transformed/support-core-utils-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-vector-drawable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/02b1aea5cff459204b7d3d2825d8dd6e/transformed/support-vector-drawable-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:loader:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/45ebdd6c070db7e44d10a36907782ea7/transformed/loader-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:viewpager:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/0abcae958a16a64ff3654daf09830c8e/transformed/viewpager-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:coordinatorlayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/d810150e23bc7cc788b70d8c2f7da952/transformed/coordinatorlayout-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:drawerlayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/4d31845f7c6079b256770d9aa09cafb2/transformed/drawerlayout-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:slidingpanelayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/471d8e8d2dcd112e40b4b63a40382678/transformed/slidingpanelayout-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:customview:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/8a222b597952930f9dd7569ead2f3660/transformed/customview-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:swiperefreshlayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/62fc7f253c2c5671ea520ba7fa4c3fc7/transformed/swiperefreshlayout-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:asynclayoutinflater:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/04a207eef1ef7be1a9f7ce9293bd24a2/transformed/asynclayoutinflater-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:support-compat:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/340ee9e672b739e783a261dd81fbeb41/transformed/support-compat-28.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.android.support:versionedparcelable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/8302cbc2a748c42d5f1a8629ac7a29bd/transformed/versionedparcelable-28.0.0/AndroidManifest.xml:17:1-25:12
+MERGED from [com.android.support:cursoradapter:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/aefdb038b4d9448364a16cdf52dd03c9/transformed/cursoradapter-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:runtime:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/c38968f474ba5b5aa5c6d15c6d2140a6/transformed/runtime-1.1.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:documentfile:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/51010919024b370e8b191dc0bf418291/transformed/documentfile-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:localbroadcastmanager:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/eae7cc13317fd051f5ec24e42e7ff067/transformed/localbroadcastmanager-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:print:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/22f7defb94a64b097e55fe0b60cd6fd8/transformed/print-28.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:viewmodel:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/eab5842e58332d0526304eef049fdb22/transformed/viewmodel-1.1.1/AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:livedata:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/02a99ddc504f85406d1ffca484963926/transformed/livedata-1.1.1/AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.lifecycle:livedata-core:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/8bc637c9bb6fdd269faba04b049cceea/transformed/livedata-core-1.1.1/AndroidManifest.xml:17:1-22:12
+MERGED from [android.arch.core:runtime:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/ded8fa6ed686d671f6f6b4453e07d3ac/transformed/runtime-1.1.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.android.support:interpolator:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/1a9678bfc00931a873655e47f5bccd40/transformed/interpolator-28.0.0/AndroidManifest.xml:17:1-22:12
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:2:1-16:12
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:2:1-16:12
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:2:1-16:12
+	package
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:3:7-45
+		INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+	android:versionName
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:5:7-32
+		INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:2:11-69
+	android:versionCode
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:4:7-30
+		INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+application
+ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:6:5-15:19
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] /Users/jayajha/.gradle/caches/transforms-3/5272333e2979d7cbc3cfa45dea7e8659/transformed/constraint-layout-1.1.3/AndroidManifest.xml:9:5-20
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] /Users/jayajha/.gradle/caches/transforms-3/5272333e2979d7cbc3cfa45dea7e8659/transformed/constraint-layout-1.1.3/AndroidManifest.xml:9:5-20
+MERGED from [com.android.support:support-compat:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/340ee9e672b739e783a261dd81fbeb41/transformed/support-compat-28.0.0/AndroidManifest.xml:22:5-94
+MERGED from [com.android.support:support-compat:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/340ee9e672b739e783a261dd81fbeb41/transformed/support-compat-28.0.0/AndroidManifest.xml:22:5-94
+MERGED from [com.android.support:versionedparcelable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/8302cbc2a748c42d5f1a8629ac7a29bd/transformed/versionedparcelable-28.0.0/AndroidManifest.xml:22:5-23:19
+MERGED from [com.android.support:versionedparcelable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/8302cbc2a748c42d5f1a8629ac7a29bd/transformed/versionedparcelable-28.0.0/AndroidManifest.xml:22:5-23:19
+	android:appComponentFactory
+		ADDED from [com.android.support:support-compat:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/340ee9e672b739e783a261dd81fbeb41/transformed/support-compat-28.0.0/AndroidManifest.xml:22:18-91
+	android:label
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:6:48-80
+	android:icon
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:6:18-47
+activity#com.androidbook.sensors.list.MainActivity
+ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:7:9-14:20
+	android:label
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:8:19-51
+	android:exported
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:9:13-36
+	android:name
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:7:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:10:13-13:29
+action#android.intent.action.MAIN
+ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:11:17-69
+	android:name
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:11:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:12:17-77
+	android:name
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:12:27-74
+uses-sdk
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+MERGED from [com.android.support:appcompat-v7:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/ffd39c7ed577cb7090c0387a55ca0c86/transformed/appcompat-v7-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:appcompat-v7:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/ffd39c7ed577cb7090c0387a55ca0c86/transformed/appcompat-v7-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] /Users/jayajha/.gradle/caches/transforms-3/5272333e2979d7cbc3cfa45dea7e8659/transformed/constraint-layout-1.1.3/AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.support.constraint:constraint-layout:1.1.3] /Users/jayajha/.gradle/caches/transforms-3/5272333e2979d7cbc3cfa45dea7e8659/transformed/constraint-layout-1.1.3/AndroidManifest.xml:5:5-7:41
+MERGED from [com.android.support:support-fragment:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/425b7869a97165f74719c69a9565ea5b/transformed/support-fragment-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-fragment:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/425b7869a97165f74719c69a9565ea5b/transformed/support-fragment-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:animated-vector-drawable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/49125151926a6114bd95c6b67cec2471/transformed/animated-vector-drawable-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:animated-vector-drawable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/49125151926a6114bd95c6b67cec2471/transformed/animated-vector-drawable-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-ui:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/f5de69f81f0dcba579c59e1db7629442/transformed/support-core-ui-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-ui:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/f5de69f81f0dcba579c59e1db7629442/transformed/support-core-ui-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-utils:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/b80ad2fb1a707e081475e9108d8df9ea/transformed/support-core-utils-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-core-utils:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/b80ad2fb1a707e081475e9108d8df9ea/transformed/support-core-utils-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/02b1aea5cff459204b7d3d2825d8dd6e/transformed/support-vector-drawable-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-vector-drawable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/02b1aea5cff459204b7d3d2825d8dd6e/transformed/support-vector-drawable-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:loader:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/45ebdd6c070db7e44d10a36907782ea7/transformed/loader-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:loader:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/45ebdd6c070db7e44d10a36907782ea7/transformed/loader-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:viewpager:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/0abcae958a16a64ff3654daf09830c8e/transformed/viewpager-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:viewpager:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/0abcae958a16a64ff3654daf09830c8e/transformed/viewpager-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:coordinatorlayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/d810150e23bc7cc788b70d8c2f7da952/transformed/coordinatorlayout-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:coordinatorlayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/d810150e23bc7cc788b70d8c2f7da952/transformed/coordinatorlayout-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:drawerlayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/4d31845f7c6079b256770d9aa09cafb2/transformed/drawerlayout-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:drawerlayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/4d31845f7c6079b256770d9aa09cafb2/transformed/drawerlayout-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:slidingpanelayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/471d8e8d2dcd112e40b4b63a40382678/transformed/slidingpanelayout-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:slidingpanelayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/471d8e8d2dcd112e40b4b63a40382678/transformed/slidingpanelayout-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:customview:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/8a222b597952930f9dd7569ead2f3660/transformed/customview-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:customview:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/8a222b597952930f9dd7569ead2f3660/transformed/customview-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:swiperefreshlayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/62fc7f253c2c5671ea520ba7fa4c3fc7/transformed/swiperefreshlayout-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:swiperefreshlayout:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/62fc7f253c2c5671ea520ba7fa4c3fc7/transformed/swiperefreshlayout-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:asynclayoutinflater:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/04a207eef1ef7be1a9f7ce9293bd24a2/transformed/asynclayoutinflater-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:asynclayoutinflater:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/04a207eef1ef7be1a9f7ce9293bd24a2/transformed/asynclayoutinflater-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-compat:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/340ee9e672b739e783a261dd81fbeb41/transformed/support-compat-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:support-compat:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/340ee9e672b739e783a261dd81fbeb41/transformed/support-compat-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:versionedparcelable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/8302cbc2a748c42d5f1a8629ac7a29bd/transformed/versionedparcelable-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:versionedparcelable:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/8302cbc2a748c42d5f1a8629ac7a29bd/transformed/versionedparcelable-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:cursoradapter:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/aefdb038b4d9448364a16cdf52dd03c9/transformed/cursoradapter-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:cursoradapter:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/aefdb038b4d9448364a16cdf52dd03c9/transformed/cursoradapter-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:runtime:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/c38968f474ba5b5aa5c6d15c6d2140a6/transformed/runtime-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:runtime:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/c38968f474ba5b5aa5c6d15c6d2140a6/transformed/runtime-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:documentfile:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/51010919024b370e8b191dc0bf418291/transformed/documentfile-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:documentfile:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/51010919024b370e8b191dc0bf418291/transformed/documentfile-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:localbroadcastmanager:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/eae7cc13317fd051f5ec24e42e7ff067/transformed/localbroadcastmanager-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:localbroadcastmanager:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/eae7cc13317fd051f5ec24e42e7ff067/transformed/localbroadcastmanager-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:print:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/22f7defb94a64b097e55fe0b60cd6fd8/transformed/print-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:print:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/22f7defb94a64b097e55fe0b60cd6fd8/transformed/print-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:viewmodel:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/eab5842e58332d0526304eef049fdb22/transformed/viewmodel-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:viewmodel:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/eab5842e58332d0526304eef049fdb22/transformed/viewmodel-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/02a99ddc504f85406d1ffca484963926/transformed/livedata-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/02a99ddc504f85406d1ffca484963926/transformed/livedata-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata-core:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/8bc637c9bb6fdd269faba04b049cceea/transformed/livedata-core-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [android.arch.lifecycle:livedata-core:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/8bc637c9bb6fdd269faba04b049cceea/transformed/livedata-core-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [android.arch.core:runtime:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/ded8fa6ed686d671f6f6b4453e07d3ac/transformed/runtime-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [android.arch.core:runtime:1.1.1] /Users/jayajha/.gradle/caches/transforms-3/ded8fa6ed686d671f6f6b4453e07d3ac/transformed/runtime-1.1.1/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:interpolator:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/1a9678bfc00931a873655e47f5bccd40/transformed/interpolator-28.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.android.support:interpolator:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/1a9678bfc00931a873655e47f5bccd40/transformed/interpolator-28.0.0/AndroidManifest.xml:20:5-44
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+		ADDED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml

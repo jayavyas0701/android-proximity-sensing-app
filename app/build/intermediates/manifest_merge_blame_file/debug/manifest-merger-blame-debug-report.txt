@@ -1,0 +1,44 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.androidbook.sensors.list"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+9        android:targetSdkVersion="28" />
+9-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml
+10
+11    <application
+11-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:6:5-15:19
+12        android:appComponentFactory="android.support.v4.app.CoreComponentFactory"
+12-->[com.android.support:support-compat:28.0.0] /Users/jayajha/.gradle/caches/transforms-3/340ee9e672b739e783a261dd81fbeb41/transformed/support-compat-28.0.0/AndroidManifest.xml:22:18-91
+13        android:debuggable="true"
+14        android:icon="@drawable/icon"
+14-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:6:18-47
+15        android:label="@string/app_name"
+15-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:6:48-80
+16        android:testOnly="true" >
+17        <activity
+17-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:7:9-14:20
+18            android:name="com.androidbook.sensors.list.MainActivity"
+18-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:7:19-47
+19            android:exported="true"
+19-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:9:13-36
+20            android:label="@string/app_name" >
+20-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:8:19-51
+21            <intent-filter>
+21-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:10:13-13:29
+22                <action android:name="android.intent.action.MAIN" />
+22-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:11:17-69
+22-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:11:25-66
+23
+24                <category android:name="android.intent.category.LAUNCHER" />
+24-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:12:17-77
+24-->/Users/jayajha/GitProjects/SensorList/SensorList/app/src/main/AndroidManifest.xml:12:27-74
+25            </intent-filter>
+26        </activity>
+27    </application>
+28
+29</manifest>

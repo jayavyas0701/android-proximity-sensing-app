@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Proximity Clap App</string>
+    <string name="instructions">Move your hand over the phone\'s proximity sensor and then remove it quickly. One near-then-far motion counts as one clap.</string>
+    <string name="sensor_not_available">This phone does not have a proximity sensor.</string>
+    <string name="sensor_ready">Proximity sensor: %1$s\nMax range: %2$.2f</string>
+    <string name="sensor_value_unavailable">Current value: unavailable</string>
+    <string name="sensor_value_format">Current value: %1$.2f / %2$.2f</string>
+    <string name="status_not_supported">Proximity sensor not supported</string>
+    <string name="status_waiting">Waiting for clap motion</string>
+    <string name="status_hand_detected">Hand detected near sensor</string>
+    <string name="status_hand_removed">Hand removed from sensor</string>
+    <string name="clap_count_format">Clap count: %1$d</string>
+    <string name="event_not_supported">Try this on a physical phone with a proximity sensor.</string>
+    <string name="event_waiting">Ready. Cover the sensor and remove your hand quickly.</string>
+    <string name="event_cover_sensor">Sensor covered. Now remove your hand to complete the clap.</string>
+    <string name="event_clap_detected">Clap detected. Total claps: %1$d</string>
+    <string name="event_too_slow">Motion was too slow (%1$d ms). Try a quicker hand movement.</string>
+    <string name="event_reset">Counter reset. Ready for a new demo.</string>
+    <string name="reset_button">Reset Counter</string>
+</resources>
